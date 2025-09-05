@@ -1,0 +1,18 @@
+.trands_section{
+
+}
+
+
+.trands_section .box{
+ position: relative;
+ background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.2) 100%);
+border-radius: var(--border-radius-24);
+overflow: hidden;
+}
+
+.trands_section .box-text {
+ position: absolute;
+ left: 0;
+ padding: 0 24px;
+ bottom: 32px;
+}

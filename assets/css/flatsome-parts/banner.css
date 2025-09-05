@@ -1,0 +1,46 @@
+.banner h2 {
+font-weight: 700;
+font-size: 48px;
+line-height: 48px;
+letter-spacing: 0%;
+
+}
+.banner p {
+font-weight: 600;
+font-size: 16px;
+margin-block: 2.5rem;
+}
+.banner {
+    border-radius: var(--border-radius-banner);
+}
+.banner-bg.fill{
+   border-radius: var(--border-radius-banner);
+}
+.hero-slider .next,.hero-slider .previous {
+    height: 40px;
+    min-height: 40px;
+    left: auto;
+    right: 60px;
+    background: transparent;
+    width: 64px;
+    border: 1px solid var(--color-secondary);
+}
+.hero-slider .next svg,.hero-slider .previous svg {
+    width: 12px;
+    padding: 0;
+}
+.hero-slider .next svg path,.hero-slider .previous svg path{
+    fill: var(--color-secondary) !important;
+}
+.hero-slider .next:hover svg path,.hero-slider .previous:hover svg path,.hero-slider .next:focus svg path,.hero-slider .previous:focus svg path{
+    fill: var(--color-white) !important;
+}
+.hero-slider .next:hover,.hero-slider .previous:hover,.hero-slider .next:focus,.hero-slider .previous:focus {
+    background: var(--color-secondary);
+}
+.hero-slider .previous {
+    margin-top: 24px;
+}
+.hero-slider .next {
+    margin-top: -24px;
+}

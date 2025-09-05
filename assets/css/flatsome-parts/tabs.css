@@ -1,0 +1,37 @@
+/* Clear file on new project, no global styles required */
+
+.product-tabs .col-inner {
+  /* max-width: 100% !important; */
+}
+
+.product-tabs__button {
+  /* position: relative; */
+  /* z-index: 30; */
+}
+
+.nav-line-bottom>li>a:before, .nav-line-grow>li>a:before, .nav-line>li>a:before {
+    /* height: 4px; */
+}
+
+.tabbed-content .nav>li>a {
+    /* padding-bottom: 15px; */
+    /* padding-top: 12px; */
+}
+
+.tabbed-content .nav>li {
+    /* margin-right: 60px; */
+}
+
+.tab-panels {
+    /* padding-top: 2.5rem; */
+}
+
+.product-tabs .flickity-button {
+    /* display: none; */
+}
+
+@media (max-width: 849px) {
+    .tab-panels {
+        /* padding-top: 40px; */
+    }
+}

@@ -1,0 +1,29 @@
+.accordion-title {
+    /* border-top: 0;
+    border-radius: 16px;
+    background-color: var(--color-gray-300);
+    min-height: var(--input-height);;
+    display: flex;
+    align-items: center; */
+}
+
+.accordion-title.active {
+    /* background-color: var(--primary-color); */
+}
+
+.accordion-item {
+    /* margin-bottom: 15px; */
+}
+
+.about_us_page_values {
+    /* padding-left: 0 !important;
+    padding-right: 0 !important */
+}
+
+.accordion-inner a {
+    /* color: var(--color-light-100); */
+}
+
+.dark .accordion-inner p a:hover {
+	/* color: var(--primary-color); */
+}

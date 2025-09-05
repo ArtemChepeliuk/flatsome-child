@@ -1,0 +1,167 @@
+button,
+.button,
+.added_to_cart,
+.cart_totals .button,
+.button {
+    cursor: pointer;
+    min-height: var(--button-height);;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    width: fit-content;
+    line-height: 1;
+
+    font-family: 'Inter';
+font-weight: 600;
+font-size: 16px;
+line-height: 16px;
+
+}
+
+.zoom-button {
+    min-height: 0;
+}
+
+body input[type='submit'], 
+body input[type="button"], 
+body button:not(.icon), 
+body .button:not(.icon) {
+    border-radius: var(--border-radius-banner) !important;
+    min-height: var(--button-height);
+}
+
+.button.white {
+    background-color: transparent !important;
+    border: 1px solid var(--color-neutral-200);
+}
+
+a {
+    cursor: pointer;
+}
+
+input.ux-quantity__button.is-form {
+    /* padding-left: 10px;
+    padding-right: 10px; */
+}
+
+/*WooCommerce notification like product added to cart, coupon applied etc.*/
+
+.message-container a {
+    color: var(--color-light-100) !important;
+    text-decoration: underline;
+    transition: .3s all;
+}
+
+.message-container {
+    color: var(--color-light-100) !important;
+    display: inline;
+}
+
+.message-wrapper {
+    padding: 20px;
+    color: var(--color-light-100);
+    background-color: var(--primary-color);
+    margin-bottom: 16px;
+}
+
+.message-wrapper li:last-child {
+    margin-bottom: 0;
+}
+
+.woocommerce-cart .message-wrapper,
+.woocommerce-checkout .message-wrapper,
+.woocommerce-checkout .woocommerce-form-coupon,
+.woocommerce-checkout form.woocommerce-checkout {
+    /* max-width: 1002px; */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.woocommerce-checkout form.woocommerce-checkout {
+    margin-bottom: 0;
+}
+
+.message-container a:hover {
+    color: var(--primary-color);
+}
+
+.box a.button {
+    /* display: inline-flex; */
+}
+
+a.added_to_cart {
+    /* display: inline-flex; */
+}
+
+.actions .button {
+    /* line-height: var(--button-height); */
+}
+
+.button, button, input[type=button], input[type=reset], input[type=submit],
+.is-form, button.is-form, button[type=submit].is-form, input[type=button].is-form, input[type=reset].is-form, input[type=submit].is-form {
+    /* font-weight: 500; */
+}
+
+@media (max-width: 549px) {
+    .button, button, input[type=button], input[type=reset], input[type=submit] {
+        /* font-size: 16px; */
+    }
+
+    .button-center-mobile .text-right {
+        /* text-align: center; */
+    }
+    
+}
+
+.is-form, button.is-form, button[type=submit].is-form, input[type=button].is-form, input[type=reset].is-form, input[type=submit].is-form {
+    /* background-color: var(--color-neutral-100);
+    text-shadow: none;
+    border: 1px solid var(--color-neutral-200);
+    line-height: 1;
+    min-width: var(--input-height); */
+}
+
+.button.is-form:hover {
+}
+
+.button.is-form[name="apply_coupon"]:hover {
+}
+
+.woocommerce-column__title, .woocommerce-order-details__title {
+}
+
+header a.wishlist-link {
+    border: 1px solid #D5D5D5;
+    border-radius: 50%;
+    padding: 7px 8px;
+    aspect-ratio: 1;
+    width: 36px;
+    height: 36px;
+}
+
+header .wishlist-icon.icon-heart-o{
+    transform: translateY(-1px);
+}
+
+header .wishlist-icon.icon-heart-o::before{
+    font-size: 18px;
+}
+
+a.wishlist-link {
+    border: 1px solid #D5D5D5;
+    border-radius: 50%;
+    padding: 7px 8px;
+    aspect-ratio: 1;
+    width: 36px;
+    height: 36px;
+}
+
+.wishlist-icon.icon-heart-o{
+    transform: translateY(-1px);
+}
+
+.wishlist-icon.icon-heart-o::before{
+    font-size: 18px;
+}

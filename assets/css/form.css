@@ -1,0 +1,106 @@
+.form-flat input:not([type=submit]) {
+    /* background-color: var(--color-neutral-100) !important; */
+    /* min-height: 40px; */
+    /* border-radius: var(--border-radius-banner); */
+}
+
+input[type=button].is-form,
+input[type=date], 
+input[type=email], 
+input[type=password], 
+input[type=search], 
+input[type=tel], 
+input[type=text],
+ input[type=url], 
+ select, 
+ textarea {
+    /* background-color: var(--color-light-100); */
+    /* color: var(--color-nav-link) !important; */
+    /* text-shadow: none; */
+    /* border: none; */
+    /* border-radius: var(--border-radius-banner); */
+    /* padding: 10px 12px; */
+    /* box-shadow: 0px 1px 2px 0px #1018280D; */
+    /* border: 1px solid var(--color-border); */
+    /* caret-color: var(--primary-color); */
+}
+
+:is(input,select,textarea) {
+    /* accent-color: var(--primary-color) !important; */
+}
+
+label.xoo-el-form-label,
+.dark .xoo-el-lostpw-tgr,
+label {
+    /* font-size: 16px; */
+    /* color: var(--color-nav-link); */
+}
+
+select {
+    /* background-color: var(--color-neutral-100); */
+    /* padding-right: 30px; */
+}
+
+.select2-selection__rendered {
+  /* height: var(--input-height) !important; */
+  /* line-height: var(--input-height) !important; */
+}
+
+.woocommerce-EditAccountForm input[type=password], .woocommerce-form input[type=password],
+.woocommerce-MyAccount-navigation-link--customer-logout .button {
+    /* padding: 12px 24px; */
+}
+
+.nav.nav-vertical .children .woocommerce-MyAccount-navigation-link--customer-logout {
+    /* margin-top: 5px; */
+}
+
+.woocommerce-MyAccount-navigation-link--customer-logout .button {
+    /* display: flex !important; */
+    
+}
+
+.woocommerce-MyAccount-navigation-link--customer-logout .button:hover {
+    /* color: var(--color-light-100); */
+} 
+
+input[type=number] {
+    /* background-color: var(--color-neutral-100); */
+    /* color: var(--color-nav-link) !important; */
+    /* text-shadow: none; */
+    /* border-radius: 6px; */
+    /* min-width: 60px; */
+    /* box-shadow: none; */
+}
+.show-password-input {
+    /* height: var(--button-height);; */
+}
+
+.select-resize-ghost, .select2-container .select2-choice, .select2-container .select2-selection, input[type=date], input[type=email], input[type=number], input[type=password], input[type=tel], input[type=text], input[type=url], select, textarea {
+    /* height: var(--input-height);; */
+}
+
+input[type=search] {
+    /* height: 40px; */
+}
+
+input[type=email]:focus, input[type=number]:focus, input[type=password]:focus, input[type=search]:focus, input[type=tel]:focus, input[type=text]:focus, select:focus, textarea:focus,
+body .xoo-aff-group input[type="text"]:focus, 
+body .xoo-aff-group input[type="password"]:focus, 
+body .xoo-aff-group input[type="email"]:focus, 
+body .xoo-aff-group input[type="number"]:focus, 
+body .xoo-aff-group select:focus, 
+body .xoo-aff-group select + .select2:focus, 
+body .xoo-aff-group input[type="tel"]:focus, 
+body .xoo-aff-group input[type="file"]:focus {
+    /* background-color: var(--color-gray-300); */
+    /* box-shadow: none; */
+    /* border-color: var(--primary-color); */
+    
+}
+
+.quantity input[type=button]:hover {
+    /* background-color: var(--primary-color); */
+    /* box-shadow: none !important; */
+    /* color: var(--color-light-100) !important; */
+}

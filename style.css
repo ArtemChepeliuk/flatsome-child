@@ -1,0 +1,126 @@
+/*
+Theme Name: Flatsome child
+Description: This is a child theme for Flatsome Theme
+Author: UX Themes
+Template: flatsome
+Version: 1.1.2
+*/
+
+/*************** ADD CUSTOM CSS HERE.   ***************/
+
+/* 
+
+Flatsome CSS variables based on colors from the customizer
+--primary-color: #18f1ca;
+--fs-color-primary: #18f1ca;
+--fs-color-secondary: #ffffff;
+--fs-color-success: #7a9c59;
+--fs-color-alert: #b20000;
+--fs-experimental-link-color: #797171;
+--fs-experimental-link-color-hover: #18f1ca;
+ */
+
+
+ /*Changelog
+ 
+ v1.1
+ homepage qa
+ handing over to review
+ 
+ */
+
+
+/* Import all CSS files from the assets folder  */
+
+@import url(./assets/css/layout.css);
+@import url(./assets/css/global.css);
+
+@import url(./assets/css/header.css);
+@import url(./assets/css/footer.css);
+@import url(./assets/css/typography.css);
+
+@import url(./assets/css/form.css);
+
+
+@import url(./assets/css/flatsome-parts/buttons.css);
+@import url(./assets/css/flatsome-parts/banner.css);
+@import url(./assets/css/flatsome-parts/slider.css);
+@import url(./assets/css/flatsome-parts/icon-box.css);
+@import url(./assets/css/flatsome-parts/product-small.css);
+@import url(./assets/css/flatsome-parts/wishlist.css);
+@import url(./assets/css/flatsome-parts/page-title.css);
+@import url(./assets/css/flatsome-parts/accordion.css);
+@import url(./assets/css/flatsome-parts/category-boxes.css);
+@import url(./assets/css/flatsome-parts/tabs.css);
+
+@import url(./assets/css/rs-parts/currency-switcher.css);
+@import url(./assets/css/rs-parts/wishlist.css);
+
+
+@import url(./assets/css/scrollbar.css);
+
+@import url(./assets/css/blocks/hero.css);
+@import url(./assets/css/blocks/features.css);
+@import url(./assets/css/blocks/trends.css);
+@import url(./assets/css/blocks/content-block.css);
+@import url(./assets/css/blocks/categories.css);
+
+@import url(./assets/css/woo/single-product.css);
+@import url(./assets/css/woo/woof-husky-product-filter.css);
+@import url(./assets/css/woo/archive-product.css);
+@import url(./assets/css/woo/cart.css);
+@import url(./assets/css/woo/checkout.css);
+@import url(./assets/css/woo/my-account.css);
+@import url(./assets/css/woo/yith.css);
+@import url(./assets/css/woo/login-register.css);
+@import url(./assets/css/woo/price.css);
+@import url(./assets/css/woo/orderby.css);
+
+
+/* @import url(/assets/css/colors.css); */
+@import url(./assets/css/layout.css);
+@import url(./assets/css/header.css);
+@import url(./assets/css/footer.css);
+/* @import url(./assets/css/sidebar.css); */
+/* @import url(./assets/css/blog.css); */
+@import url(./assets/css/woocommerce.css);
+@import url(./assets/css/woocommerce-checkout.css);
+@import url(./assets/css/woocommerce-cart.css); 
+
+
+:root {
+    --color-light-100: #FFFFFF;
+    --color-nav-link: #171717;
+
+    --color-neutral-100: #FFFDF4;
+    --color-neutral-200: #E5E5E5;
+    --color-neutral-300: #9A9A9A;
+    --color-neutral-400: #A3A3A3;
+    --color-neutral-500: #737373;
+    --color-neutral-600: #3F403F;
+    --color-primary: #eb6d20;
+
+    --color-secondary: #006aff;
+    --color-wishlist-active: #eb6d20;
+
+    --color-text: #3E3E3E;
+
+    --color-labels: #36373f;
+
+    --color-border: var(--color-neutral-200);
+
+    --input-height: 3.75rem;
+    --button-height: 40px;
+
+    --font-primary: "Manrope", sans-serif;
+    --font-secondary: "Manrope", sans-serif;
+    --font-poppins: "Poppins", sans-serif;
+    --border-radius-banner: 24px;
+    --border-radius-24: 24px;
+    --border-radius-50: 50px;
+
+
+    --color-white: #ffffff;
+    --color-pale-gray: #f8f8f8;
+    --color-gray: #EFEFEF;
+}

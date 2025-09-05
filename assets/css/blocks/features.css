@@ -1,0 +1,31 @@
+.home_features .feature_col.feature_col {
+padding: 24px;
+border-radius: 20px;
+background-color: #EFEFEF;
+}
+.home_features .feature_col .col {
+padding: 0
+}
+
+.home_features .feature_col .col h5{
+font-weight: 600;
+font-size: 16px;
+line-height: 16px;
+margin-bottom: 20px;
+}
+
+.home_features .feature_col .col p{
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+margin-bottom: 0;
+max-width: 167px;
+}
+
+.home_features .feature_col .img {
+ max-width: 126px;
+ aspect-ratio: 1;
+ border-radius: 50%;
+ overflow: hidden;
+ margin-left: auto;
+}

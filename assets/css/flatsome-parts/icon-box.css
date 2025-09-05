@@ -1,0 +1,7 @@
+.icon-box-left {
+    align-items: center;
+}
+
+.icon-box-left .icon-box-img+.icon-box-text {
+    padding-left: 20px;
+}

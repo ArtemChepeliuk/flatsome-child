@@ -1,0 +1,17 @@
+/* Anything global*/
+
+.section.dark {
+    background-color: var(--color-secondary);
+}
+
+.cn-text-container {
+    color: var(--color-nav-link) !important;
+}
+
+.button.back-to-top {
+    display: none;
+}
+
+.cta .button {
+    margin-right: 0;
+}

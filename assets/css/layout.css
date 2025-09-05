@@ -1,0 +1,30 @@
+/* Reflect custom changes to layout */
+
+.ux-mini-cart-empty-icon path {
+    fill: var(--color-light-100);
+}
+
+/* Avoid blank space on short height pages start*/
+
+#main {
+    min-height: calc(100vh - 80px - 230px);
+}
+
+/* Avoid blank space on short height pages end */
+
+
+/* Fixing random classes in product description */
+.col-xs-24 {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+
+/*Container for default page template*/
+
+.text-page-template,
+.row.text-page-template {
+    max-width: 1002px;
+    margin-left: auto;
+    margin-right: auto;
+}

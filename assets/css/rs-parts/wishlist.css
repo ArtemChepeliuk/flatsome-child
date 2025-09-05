@@ -1,0 +1,50 @@
+.yith-wcwl-add-to-wishlist-button__label {
+    font-size: 0;
+    display: none;
+}
+
+.box-text a.yith-wcwl-add-to-wishlist-button-anchor-wrapper {
+    margin-bottom: 0; 
+    margin-top: 0;
+}
+
+button.yith-wcwl-add-to-wishlist-button {
+    background-color: var(--primary-color);
+    border-radius: 50% !important;
+    width: 48px;
+    height: 48px;
+    margin-bottom: 0;
+    margin-right: 0;
+}
+
+body button.yith-wcwl-add-to-wishlist-button {
+    border-radius: 50% !important;
+}
+
+button.yith-wcwl-add-to-wishlist-button:hover {
+    background-color: var(--color-wishlist-active);
+}
+
+.yith-add-to-wishlist-button-block {
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 24px;
+}
+
+@media (max-width: 1240px) {
+    .yith-add-to-wishlist-button-block {
+        margin-right: 15px;
+    }
+}
+
+button.yith-wcwl-add-to-wishlist-button svg{
+    stroke: var(--color-light-100);
+}
+
+button.yith-wcwl-add-to-wishlist-button--added {
+    background: var(--color-wishlist-active);
+}
+
+button.yith-wcwl-add-to-wishlist-button--added svg {
+    stroke: var(--primary-color);
+}

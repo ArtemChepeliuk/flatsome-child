@@ -1,0 +1,122 @@
+html body {
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+.banner h1, .banner h2, .banner h3 {
+    font-weight: 600;
+}
+
+h1,
+.banner h1,
+.h1 {
+    font-size: 60px;
+    line-height: 1.07;
+    font-weight: 800;
+}
+
+@media (max-width: 1240px) {
+    h1,
+    .banner h1,
+    .h1 {
+        font-size: 48px;
+    }
+}
+
+@media (max-width: 849px) {
+    h1,
+    .banner h1,
+    .h1 {
+        font-size: 36px;
+    }
+}
+
+h2,
+.h2 {
+    line-height: 1.07;
+
+font-weight: 600;
+font-size: 32px;
+
+}
+
+@media (max-width: 1240px) {
+    h2,
+    .banner h2,
+    .h2 {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 849px) {
+    h2,
+    .banner h2,
+    .h2 {
+        font-size: 26px;
+    }
+}
+
+h3,
+.banner h3,
+.product-page-price,
+.h3 {
+    font-size: 36px;
+    line-height: 1.22;
+}
+
+@media (max-width: 1240px) {
+    h3,
+    .banner h3,
+    .h3 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 849px) {
+    h3,
+    .banner h3,
+    .h3 {
+        font-size: 22px;
+    }
+}
+
+
+body h4,
+.banner h4,
+.h4 {
+    font-family: var(--font-secondary);
+    font-size: 20px;
+    line-height: 1.4;
+    font-weight: 600;
+}
+
+body h5,
+.banner h5,
+.h5 {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+body h6,
+.banner h6,
+.h6 {
+    font-size: 14px;
+    line-height: 1.4;
+    font-weight: 600;
+}
+
+
+/*Custom styles, you may not need this*/
+
+.text-page-template h1,
+.text-page-template h2,
+.text-page-template h3 {
+    color: var(--primary-color);
+    margin-bottom: 40px;
+}
+
+.text-page-template h4,
+.text-page-template h5,
+.text-page-template h6 {
+    margin-bottom: 30px;
+}

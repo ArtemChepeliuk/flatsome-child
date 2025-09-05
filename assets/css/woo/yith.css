@@ -1,0 +1,8 @@
+#yith-wcwl-popup-message{
+    background-color: var(--color-gray-300) !important;
+    border-color: var(--primary-color);
+}
+
+.wishlist_table thead {
+    display: none;
+}

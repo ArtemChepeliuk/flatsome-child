@@ -1,0 +1,40 @@
+
+/* Hide some artefacts on hover */
+.wishlist-popup.dark {
+    display: none !important;
+}
+
+/**/
+
+.wishlist-icon .wishlist-button {
+    /* border: 0; */
+}
+
+.image-tools .wishlist-button:hover {
+    /* background-color: transparent; */
+    /* border-color: transparent; */
+}
+
+.wishlist-button:hover i {
+    /* color: var(--primary-color); */
+}
+
+.wishlist-button.wishlist-added i{
+    /* color: var(--primary-color); */
+}
+
+@media (min-width: 420px) { 
+
+    .image-tools .wishlist-icon {
+        /* display: none; */
+    }
+
+}
+
+@media (max-width: 849px) {
+    #yith-wcwl-popup-message {
+        /* transform: translateX(-50%); */
+        /* margin-left: 0 !important; */
+    }    
+}
+

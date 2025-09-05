@@ -1,0 +1,97 @@
+.flickity-page-dots .dot {
+    /* background-color: var(--color-neutral-100); */
+}
+
+.flickity-button {
+    height: 40px;
+    min-height: 40px;
+    left: auto;
+    right: 60px;
+    background: transparent;
+    width: 64px;
+    border: 1px solid var(--color-secondary);
+}
+
+.flickity-button:hover {
+    background-color: var(--color-secondary);
+}
+
+.slider .flickity-prev-next-button .arrow.arrow {
+    fill: var(--color-secondary)
+}
+
+
+
+.flickity-prev-next-button.previous {
+    left: auto;
+    right: 2%;
+        top: auto;
+    bottom: calc(50% - var(--button-height) - 5px)
+}
+
+.flickity-prev-next-button {
+    bottom: auto;
+    top: calc(50% - var(--button-height) - 5px);
+}
+
+.slider .flickity-page-dots {
+    @media (min-width: 992px) {
+        display: none;
+    }
+
+}
+
+.slider.slider-nav-dots-simple .flickity-prev-next-button:hover svg,
+.slider .flickity-prev-next-button:hover .arrow.arrow {
+    fill: var(--color-light-100)
+}
+
+.flickity-page-dots .dot {
+    /* width: 8px; */
+    /* height: 8px; */
+    /* position: relative; */
+    /* margin: 0 10px; */
+    /* opacity: 1; */
+}
+
+/* .flickity-page-dots {
+    bottom: 50px;
+} */
+
+.slider-nav-light .flickity-page-dots .dot.is-selected {
+    /* background-color: var(--primary-color); */
+    /* border-color: var(--primary-color); */
+}
+
+.slider-nav-light .flickity-page-dots .dot {
+    /* border-color: var(--primary-color); */
+}
+
+@media (max-width: 550px) {
+    .flickity-page-dots {
+        /* left: 10px; */
+        /* width: calc(100% - 20px); */
+    }
+}
+
+@media (min-width: 1240px) {
+
+    .home .row-slider .flickity-page-dots,
+    .home .slider-nav-outside .flickity-page-dots {
+        /* bottom: -40px; */
+        display: none;
+    }
+
+}
+
+
+
+.nav-dots-small .flickity-page-dots .dot,
+.row-slider .flickity-page-dots .dot {
+    /* background-color: var(--color-wishlist-active); */
+    /* opacity: 1; */
+}
+
+.flickity-page-dots .dot.is-selected {
+    /* background-color: var(--primary-color); */
+}

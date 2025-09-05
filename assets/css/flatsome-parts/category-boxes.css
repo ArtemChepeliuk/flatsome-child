@@ -1,0 +1,8 @@
+.box-category .uppercase {
+    text-transform: none;
+}
+
+.box-category h5 {
+    font-size: 20px;
+    font-weight: 600;
+}

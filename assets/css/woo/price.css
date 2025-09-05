@@ -1,0 +1,18 @@
+.woocommerce-Price-amount {
+  --price-color: var(--color-nav-link);
+  --price-size: 1.25rem;
+  --price-weight: 600;
+
+  color: var(--price-color) !important;
+  font-size: var(--price-size);
+  font-weight: var(--price-weight);
+}
+
+.woocommerce-Price-amount .woocommerce-Price-currencySymbol {
+  font-size: 1em;
+  vertical-align: baseline;
+}
+
+.search-price .woocommerce-Price-amount {
+  --price-size: 1rem;
+}

@@ -1,0 +1,143 @@
+/*
+* This is legacy part of functionality, may need review
+*/
+
+.woof_block_html_items {
+    height: 0;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.woof_block_html_items.open {
+    height: fit-content;
+}
+
+
+
+.woof_container:not(.woof_price_filter) h4 {
+    position: relative;
+    background-color: var(--primary-color);
+    border-radius: var(--border-radius-banner);
+    padding: 9px 70px 9px 24px;
+}
+
+
+.woof_container h4 {
+    font-size: 16px;    
+    margin-bottom: 0;
+    color: var(--color-light-100);
+}
+
+.woof_price_filter h4 {
+    margin-bottom: 40px;
+    color: var(--color-nav-link);
+}
+
+.woof_container:not(.woof_price_filter) h4:after {
+    position: absolute;
+    content: '';
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    border-right: 2px solid var(--color-light-100);
+    border-bottom: 2px solid var(--color-light-100);
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    right: 20px;
+    transform: rotate(45deg);
+}
+
+.woof_container:not(.woof_price_filter) h4 {
+    padding: 12px 70px 12px 24px;
+}
+
+.woof_block_html_items .woof_list{
+    margin-top: 40px !important;
+}
+
+.woof_container {
+    margin-bottom: 15px;
+}
+
+/*Price filter*/
+
+.irs--round .irs-from, .irs--round .irs-to, .irs--round .irs-single,
+.irs--round .irs-bar,
+.irs--round .irs-handle {
+    background-color: var(--primary-color) !important;
+}
+
+.irs--round .irs-handle {
+    border-color: var(--primary-color) !important;
+}
+
+.irs--round .irs-from:before, .irs--round .irs-to:before, .irs--round .irs-single:before {
+    border-top-color: var(--primary-color) !important;
+}
+
+.irs--round .irs-handle {
+    width: 18px !important;
+    height: 18px !important;
+}
+
+.irs--round .irs-grid {
+    display: none !important;
+} 
+
+body .woof_list_checkbox li div {
+  margin-top: 4px;
+}
+
+.widget .woof_redraw_zone ul li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.125rem;
+  gap: 1.25rem;
+}
+
+.widget .woof_redraw_zone ul li * {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.woof_price_filter h4 {
+  display: none;
+}
+
+.woof_container {
+  margin-bottom: 2.5rem;
+  padding-bottom: 0;
+}
+
+.irs--round.irs-with-grid {
+  margin-top: 5rem;
+}
+
+.icheckbox_minimal-green {
+  background-color: var(--color-light-100);
+  border: 1px solid var(--color-neutral-200);
+  border-radius: 6px;
+  width: 25px;
+  height: 25px;
+  aspect-ratio: 1 / 1;
+  background-image: none;
+}
+
+.widget .woof_redraw_zone ul li:hover .icheckbox_minimal-green {
+  background-image: url(/wp-content/themes/flatsome-child/assets/icons/checkmark.svg);
+  background-color: var(--color-primary);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 50%;
+  opacity: 0.5;
+}
+
+.icheckbox_minimal-green.checked {
+  background-image: url(/wp-content/themes/flatsome-child/assets/icons/checkmark.svg);
+  background-color: var(--color-primary);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 50%;
+}
+

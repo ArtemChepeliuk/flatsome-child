@@ -1,0 +1,17 @@
+#customer_login {
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#customer_login .account-login-inner,
+#customer_login .account-register-inner
+ {
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--border-radius-banner);
+  padding: 25px;
+}
+
+#customer_login h3 {
+  color: var(--primary-color);
+}

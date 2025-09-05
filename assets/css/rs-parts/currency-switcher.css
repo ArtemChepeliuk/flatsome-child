@@ -1,0 +1,31 @@
+/*Open plugin settings to add styles as much as you can from plugin customizer, also adjust minimal styles here for final good result*/
+
+.selectron23-container {
+    min-height: 40px !important;
+}
+
+/* .selectron23-container[data-opened="1"] {
+    max-height: 120px !important;
+} */
+
+.selectron23, .selectron23 * {
+    
+}
+
+body .selectron23-container .selectron23-option {
+    padding: 13.5px 20px;
+}
+
+.selectron23-option-title {
+    font-family: var(--font-primary) !important;
+    font-weight: 600 !important;
+}
+
+header .selectron23-container {
+   border-radius: var(--border-radius-24) !important;
+}
+
+header .selectron23-option {
+    /* background-color: var(--color-neutral-100) !important; */
+}
+
