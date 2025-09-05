@@ -12,14 +12,16 @@ button,
     padding-right: 20px;
     width: fit-content;
     line-height: 1;
-
+background-color: var(--color-secondary);
     font-family: 'Inter';
 font-weight: 600;
 font-size: 16px;
 line-height: 16px;
 
 }
-
+.account-item .toggle {
+    background-color: transparent;
+}
 .zoom-button {
     min-height: 0;
 }

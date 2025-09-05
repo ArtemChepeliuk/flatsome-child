@@ -248,11 +248,41 @@ background: #F8F8F8;
     .add-to-cart-button .yith-add-to-wishlist-button-block {
         display: block;
     }
-    .product-small .add-to-cart-button a{
+    /* .product-small .add-to-cart-button a{
         opacity: 1;
         pointer-events: auto;
         position: relative;
         top: 10px;
-    }
+    } */
+}
+@media screen and (max-width: 992px) and (min-width: 550px) {
+.products_section .large-columns-6>.col{
+    flex-basis: 33.3333333333%;
+        max-width: 33.3333333333%;
+}
+}
+@media screen and (min-width: 992px) and (max-width: 1280px) {
+.products_section .large-columns-6>.col{
+    flex-basis: 25%;
+        max-width: 25%;
+}
+}
+@media screen and (min-width: 1280px) and (max-width: 1350px){
+.products_section .large-columns-6>.col{
+    flex-basis: 20%;
+        max-width: 20%;
+}
 }
 
+@media (max-width: 992px){
+    .product-small .added_to_cart, .product-small .add-to-cart-button .add_to_cart_button{
+        position: static;
+        width: 80%;
+        margin: 1rem auto;
+        opacity: 1;
+        display: block;
+    }
+    .product-small:hover .price, .product-small:hover .product-categories{
+        opacity: 1;
+    }
+}

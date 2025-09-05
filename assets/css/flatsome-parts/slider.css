@@ -95,3 +95,14 @@
 .flickity-page-dots .dot.is-selected {
     /* background-color: var(--primary-color); */
 }
+
+
+@media (max-width: 992px){
+    .slider-nav-light .flickity-page-dots .dot.is-selected {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+.slider-nav-light .flickity-page-dots .dot {
+    border-color: var(--primary-color);
+}
+}

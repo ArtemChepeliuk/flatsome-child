@@ -1,7 +1,7 @@
 /* Anything global*/
 
 .section.dark {
-    background-color: var(--color-secondary);
+    background-color: var(--color-pale-gray);
 }
 
 .cn-text-container {

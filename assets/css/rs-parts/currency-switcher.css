@@ -29,3 +29,24 @@ header .selectron23-option {
     /* background-color: var(--color-neutral-100) !important; */
 }
 
+
+footer .selectron23-container {
+    margin-left: auto;
+     background: var(--color-secondary) !important;
+    border-radius: var(--border-radius-24) !important;
+    color: #fff !important;
+}
+footer .selectron23-container .selectron23-option{
+    background: var(--color-secondary) !important;
+    border-radius: var(--border-radius-24) !important;
+    color: #fff !important;
+}
+
+footer .selectron23-option-title{
+    text-align: left;
+    color: #fff !important;
+}
+
+footer .selectron23-container > span {
+    color: #fff !important; 
+}

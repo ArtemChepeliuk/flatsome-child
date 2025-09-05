@@ -1,14 +1,22 @@
 .absolute-footer {
     display: none;
 }
-
+.footer-wrapper{
+    padding-bottom: 60px;
+}
 .dark .ux-menu-link__link {
     border-bottom: 0;
     font-weight: 600;
     color: var(--color-neutral-100);
     margin-bottom: 12px;
 }
+.footer_row{
+    background-color: var(--color-secondary);
+    padding: 40px 60px;
+    border-radius: var(--border-radius-24);
+}
 
+.footer_row 
 .footer-menu {
     display: flex;
     flex-wrap: wrap;
@@ -63,6 +71,28 @@ footer .payment-icons img {
     margin-left: 10px;
 }
 
+.footer_menu_title{
+    font-weight: 700;
+}
+.footer_menu_title,
+footer .ux-menu-link__link{
+    text-transform: capitalize;
+    font-size: 16px;
+font-weight: 600;
+line-height: 20px;
+
+}
+
+footer .ux-menu-link__link {
+    margin-bottom: 10px;
+    padding: 0;
+}
+
+@media (max-width: 992px) {
+.footer_row{
+    padding: 40px 20px;
+}
+}
 @media (max-width: 550px) {
     .col-with-menus {
         padding-top: 30px;
@@ -72,6 +102,10 @@ footer .payment-icons img {
 .footer_section .section-bg{
     background-color: #F8F8F8;
 }
+
+
+
+
 
 /* #footer .text {
     border-top: 1px solid var(--color-gray-250);

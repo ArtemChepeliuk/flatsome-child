@@ -405,8 +405,17 @@ header .header-cart-icon:after
     padding-right: 2px;
     position: absolute;
     right: -18px;
-    text-align: center;
     top: -18px;
+    text-align: center;
     transition: transform .2s;
     z-index: 1;
+}
+@media (max-width: 1160px){
+header .wishlist-icon.icon-heart-o:after, header .header-cart-icon:after{
+    right: -12px;
+    top: -12px;
+        height: 20px;
+    line-height: 20px;
+    min-width: 20px;
+}
 }
